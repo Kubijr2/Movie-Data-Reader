@@ -1,0 +1,12 @@
+                Set 1           Set 2
+------------------------------------------------
+Count:          3               2
+Mean:           6.13            7.10
+STDV:           2.13            0.10
+Min:            4.20            7.00
+Max:            9.10            7.20
+Pos:            1               2
+Neg:            1               0
+Inc:            1               0
+Overall Best Title: Fake Movie
+Overall Worst Title: Fake Movie 3
